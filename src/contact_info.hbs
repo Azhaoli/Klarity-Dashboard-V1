@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Klarity Mobile Dashboard v1.0</title>
+		<meta name='viewport' content='width=device-width, initial-scale=1'>
+		
+		<link rel='icon' type='image/x-icon' href='/static/favicon'>
+		<link rel='stylesheet' type='text/css' href='/static/style'>
+	</head>
+	<body>
+		<div class='sidebar'>
+			<a type='button' href='/'>Home Page</a>
+			<a type='button' href='/view_reports'>Recent Reports</a>
+			<a type='button' href='/contact_info'>Contact Info</a>
+			<a type='button' href='/view_settings'>System Settings</a>
+		</div>
+		<div class='profile-bar'>
+			<div class='list' id='profiles-list'>
+				<div class='scroll-container'>
+					{{#each users as |user| ~}} <a type='button' href='/contact_info/{{user.user_id}}'>{{user.name}}</a> {{/each}}
+				</div>
+			</div>
+			<a type='button' href='/create_user'>New Profile</a>
+		</div>
+		<div class='page-container'>
+			<p style='font-size: 40px'>Contact Information for {{selected_user.name}}</p>
+			<form id='profile-forum' action='/update_user' method='GET'>
+				<table class='options'>
+					<tr>
+						<th class='col-left'>Name</th> 
+						<th class='col-right'><input type='text' name='name' value='{{selected_user.name}}'></th>
+					</tr>
+					<tr>
+						<th class='col-left'>Email</th>
+						<th class='col-right'><input type='text' name='email' value='{{selected_user.email}}'></th></th>
+					</tr>
+					<tr>
+						<th class='col-left'>Notification Time</th>
+						<th class='col-right'><input type='time' name='time' value='{{selected_user.time}}'></th>
+					</tr>
+				</table>
+				<input type='hidden' name='user_id' value='{{selected_user.user_id}}' >
+				<input type='submit' value='Update Profile'>
+			</form>
+			<a type='button' href='/delete_user/{{selected_user.user_id}}'>Delete Profile</a>
+		</div>
+	</body>
+</html>

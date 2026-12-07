@@ -1,0 +1,167 @@
+.sidebar, .list{
+  background-color: #c9e6ff;
+  display: grid-lanes;
+  width: 15%;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-top: 20px;
+  margin-right: 20px;
+  border-radius: 50px;
+  height: 95vh;
+  text-align: center;
+}
+
+#profiles-list {
+  width: 80%;
+  height: 85%;
+  margin-bottom: 25px;
+}
+
+.pass-fail-container {
+  border-radius: 30px;
+  background-color: #66a9e1;
+  color: #c9e6ff;
+}
+
+.col-left {
+  text-align: left;
+}
+
+.col-right {
+  text-align: right;
+}
+
+.profile-bar {
+  width: 15%;
+}
+
+.list {
+ padding-right: 30px;
+}
+
+.scroll-container {
+  display: block;
+  overflow-y: scroll;
+  scrollbar-color: #66a9e1 #c9e6ff;
+  height: 97%;
+  border-radius: 30px;
+  width: 100%;
+  padding-right: 15px;
+}
+
+.options, .pass-fail-container {
+  border-radius: 30px;
+  background-color: #66a9e1;
+  color: #c9e6ff;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-left: 30px;
+  padding-right: 30px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  font-size: 25px;
+}
+
+.options {
+  width: 100%;
+}
+
+.pass-fail {
+  background-color: #f6a37e;
+  width: 40%;
+  border-radius: 30px;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+.pie-chart {
+  width: 40%;
+}
+
+.line-chart {
+  width: 60%
+}
+
+.line-chart, .pie-chart {
+  align-content: center;
+  padding-top: 10px;
+  padding-left: 30px;
+  padding-right: 30px;
+  margin-right: 15px;
+  background-color: #c9e6ff;
+  border-radius: 50px;
+}
+
+.chart-container {
+  display: flex;
+  height: 60%;
+  margin-bottom: 10px;
+  width: 100%;
+}
+
+.list-container {
+  color: #f4faff;
+  background-color: #66a9e1;
+  padding-top: 10px;
+  padding-left: 30px;
+  padding-bottom: 10px;
+  border-radius: 50px;
+}
+
+.page-container {
+  display: grid-lanes;
+  width: 80%;
+  margin-left: 30px;
+  margin-right: 30px;
+  color: #66a9e1;
+}
+
+button, input, a {
+  background-color: #66a9e1;
+  color: #f4faff;
+  font-size: 20px;
+  border-radius: 30px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  border: none;
+  width: 100%;
+  margin-bottom: 30px;
+  transition: 0.5s;
+}
+
+a {
+  display:block;
+  width: auto;
+  text-decoration: none;
+  text-align: center;
+}
+
+input {
+  background-color: #c9e6ff;
+  color: #66a9e1;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+#submit {
+  width: 30%;
+  background-color: #66a9e1;
+  color: #f4faff;
+}
+
+button:hover, input:hover, a:hover {
+  background-color: #f6a37e;
+}
+
+body {
+  display: flex;
+  background-color: #f4faff;
+  height: 100vh;
+  margin: 0px;
+  font-family: Arial;
+}
+
+
+

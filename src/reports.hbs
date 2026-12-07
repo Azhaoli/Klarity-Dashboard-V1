@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Klarity Mobile Dashboard v1.0</title>
+		<meta name='viewport' content='width=device-width, initial-scale=1'>
+		
+		<link rel='icon' type='image/x-icon' href='/static/favicon'>
+		<link rel='stylesheet' type='text/css' href='/static/style'>
+	</head>
+	<body>
+		<div class='sidebar'>
+			<a type='button' href='/'>Home Page</a>
+			<a type='button' href='/view_reports'>Recent Reports</a>
+			<a type='button' href='/contact_info'>Contact Info</a>
+			<a type='button' href='/view_settings'>System Settings</a>
+		</div>
+		<div class='list'>
+			<div class='scroll-container'>
+				{{#each reports as |report|~}}
+					<a type='button' href='/view_reports/{{report}}'>{{report}}</a>
+				{{/each}}
+			</div>
+		</div>
+		<div class='page-container'>
+			<p style='font-size: 40px'>Cleanliness Issues for {{date}}</p>
+			<div class='report-container'>
+				<div class='pass-fail-container'>
+					<p class='score'><b> Cumulative pass/fail score: {{score}}% </b></p>
+					<p class='pass-fail'><b> Report status: {{pass}} </b></p>
+				</div>
+				<table class='options'>
+					<tr> <th class='col-left'><h3>Issue identified:</h3></th> <th class='col-right'><h3>Confidence:</h3></th>
+
+					<tr> <th class='col-left'>Dishes in sink</th> <th class='col-right'>{{sink_dishes}}%</th></tr>
+					<tr> <th class='col-left'>Debris on sink</th> <th class='col-right'>{{sink_debris}}%</th></tr>
+					<tr> <th class='col-left'>Debris on counter</th> <th class='col-right'>{{counter_debris}}%</th></tr>
+					<tr> <th class='col-left'>Debris on floor</th> <th class='col-right'>{{floor_debris}}%</th></tr>
+				</table>
+				<a type='button' href='/delete_report/{{date}}'>Delete Report</a>
+			</div>
+		</div>
+	</body>
+</html>

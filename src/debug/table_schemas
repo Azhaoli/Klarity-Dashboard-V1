@@ -1,0 +1,18 @@
+-- database schemas are stored internally in Appdata.db, this file is exclusicely used for reference and debugging
+
+CREATE TABLE profiles(
+	user_id TEXT PRIMARY KEY,
+	name TEXT NOT NULL,
+	email TEXT NOT NULL,
+	time TIME DEFAULT '06:00'
+);
+
+CREATE TABLE reports(
+	date DATE PRIMARY KEY,
+	sink_dishes INTEGER DEFAULT 0,
+	sink_debris	INTEGER DEFAULT 0,
+	floor_debris INTEGER DEFAULT 0,
+	counter_debris INTEGER DEFAULT 0,
+	score INTEGER NOT NULL,
+	pass BOOL NOT NULL
+);

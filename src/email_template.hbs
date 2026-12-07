@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Klarity Mobile Dashboard v1.0</title>
+		<meta name='viewport' content='width=device-width, initial-scale=1'>
+		
+		<style>{{style}}</style>
+	</head>
+	<body>
+	<div class='page-container'>
+		<p style='font-size: 40px'>Cleanliness Issues for {{date}}</p>
+		<table class='options'>
+			<div class='pass-fail-container'>
+			<p class='score'><b> Cumulative pass/fail score: {{score}}% </b></p>
+			<p class='pass-fail'><b> Report status: {{pass}} </b></p>
+		</div>
+		<tr> <th class='col-left'><h3>Issue identified:</h3></th> <th class='col-right'><h3>Confidence:</h3></th>
+
+			<tr> <th class='col-left'>Dishes in sink</th> <th class='col-right'>{{sink_dishes}}%</th></tr>
+			<tr> <th class='col-left'>Debris on sink</th> <th class='col-right'>{{sink_debris}}%</th></tr>
+			<tr> <th class='col-left'>Debris on counter</th> <th class='col-right'>{{counter_debris}}%</th></tr>
+			<tr> <th class='col-left'>Debris on floor</th> <th class='col-right'>{{floor_debris}}%</th></tr>
+		</table>
+
+	</div>
+	</body>
+</html>
